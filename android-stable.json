@@ -1,0 +1,9 @@
+{
+  "version": "0.12.1",
+  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-android.apk",
+  "sha256": "fe89b252d37465cfb619157dc569c1d22c6688e0c00b3ceb57ae06154b4fc992",
+  "notes": {
+    "de": "- Neues Branding: UUMail 悠邮 mit einem ruhigen Umschlag-Logo im Leisure-Stil\n- Alle Symbole, App-Icons und Store-Grafiken sind auf das neue UUMail-Zeichen umgestellt\n- Repository und Dokumentation heißen jetzt UUMail-Client",
+    "en": "- New branding: UUMail 悠邮 with a calm leisure-style envelope logo\n- All icons, app icons and store graphics now use the UUMail mark\n- Repository and documentation renamed to UUMail-Client"
+  }
+}

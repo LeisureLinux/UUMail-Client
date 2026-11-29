@@ -1,0 +1,43 @@
+{
+  "version": "0.12.1",
+  "notes": "{\"de\":\"- Neues Branding: UUMail 悠邮 mit einem ruhigen Umschlag-Logo im Leisure-Stil\\n- Alle Symbole, App-Icons und Store-Grafiken sind auf das neue UUMail-Zeichen umgestellt\\n- Repository und Dokumentation heißen jetzt UUMail-Client\",\"en\":\"- New branding: UUMail 悠邮 with a calm leisure-style envelope logo\\n- All icons, app icons and store graphics now use the UUMail mark\\n- Repository and documentation renamed to UUMail-Client\"}",
+  "pub_date": "2026-11-29T07:36:38Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzBoUnRVMHhuYnFHdXhOYmZlQUtMVWw0SUhDbktwZ01oc09zQWtmVVNFbmdhcHIyRmlPR3BjN0h5aDBBOXY0UU1BNzR0TU1JSFVzZ1NQeWs5QXBnRlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3Mjc0CWZpbGU6VVVNYWlsLVNldHVwLTAuMTIuMS5leGUKQm04V1pLNVJDSkMrbTc0MVhjT3daM3p6Q0ttbmFUZ3FsWldzT1kwelFva1prWEVMU09PT2JlS2piZ08velhtdnVHWE9xNHp3VmRNRTVCZ2lsRU8rRFE9PQo=",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-windows-x64-setup.exe"
+    },
+    "windows-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VyszWUVTTGs0NmNIbmlYUDhpQk11L1o3ODhLYkFTMDZlWHZmNUorQzYzOTBSSllsZjRySG1qcVRvTVdaVnI1NGZMUWpIZzlaQnV4ZXplQmVaenNkamdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3Mjc1CWZpbGU6VVVNYWlsLVNldHVwLTAuMTIuMS1hcm02NC5leGUKcmovcTU5b0hOVnZLdWJyZC9pelRDUldtZkFuUmo1RXV4amlCWlY4QnlobUlIcEVkamh3UGFoYUc5THVSeXVaVWNNNXJRNjF5dFhIbzhpQTF0Q0p3Q2c9PQo=",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-windows-arm64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1Vy9mcmZ5UDdIL2swTE9HZmE3Yy9HRWJibXlJemMydDFmcDdqaWM0UzBMdzZnMCt2dkVxV3pBZ2JGREplS1Z5SnNlNVQ2WkFVTFA1NzZxbkZqWGF5UWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3Mjc1CWZpbGU6VVVNYWlsLVVwZGF0ZS0wLjEyLjEtbWFjb3MtYXBwbGUtc2lsaWNvbgprdWZqcmtJQTFZWmJVUk5iS0ViNjFPZlRUandMYXhRNXBQdVlSTldlL0xBa2poY1pNOEV1V2t6Q1FJTXh4MElBYm1CU29TUG80a2tFSDVjTWtmekhDZz09Cg==",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-update-macos-universal"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VytjWG9mTkx0MFFWMnRqY0cxa3lqS0ZVQlhZWGIyNGx1ZlhUcWVCazNBbnhHSjF2WUwvVWx1bzR1ZEplNVA1a0ZIT3FxWXpEZnN3TndZU2hJVHB5UHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3Mjc2CWZpbGU6VVVNYWlsLVVwZGF0ZS0wLjEyLjEtbWFjb3MtaW50ZWwKNG9wUjA4N3BUdDVVQUQrb2RlMlRNQUMrU2VsbHhhbDVVWmtyV1FXMktybm43QmwyZERIUFRldWh5UVYxZjRNSWhNMU81ekNDand0a1NMK0VOUStTQUE9PQo=",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-update-macos-universal"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1V3hNdE1mdUM5a2YwTzFzR2J6enpLV0VTRFVPNCt2RjA1enlEQndrai8yMDdCU2MxRFNDNEJZakhMcEEwMm9FKzNXNytzVktMcmRTSUNpczJyQ2ROZXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3Mjc3CWZpbGU6VVVNYWlsLVNldHVwLTAuMTIuMS14ODZfNjQuQXBwSW1hZ2UKdTJNTlBjR0gxUjJEbmY3SWxmMmZRT1R2aFIvejRxYjJuamQ2Yk14WFJnMk8zRTRCL2E4NjNrOGo0QW9XcHBleXliMW5jK1JhZk1CdSt3SUdkOVI5QUE9PQo=",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-update-linux-x64.AppImage"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzlGR2xYaEFTcFI2ODlGeEtadTNvaEpvbm83TURLN2FHQlFIcHNYQzYxY3JUZGtKNlI3MkxaSHZPem9hd2s1MFFRMEFxc05tT2liQ1NRRWFQcDVsVWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3Mjc4CWZpbGU6VVVNYWlsLTAuMTIuMS1saW51eC14ODZfNjQuZGViCm1Lem0yMUFMTFE1Z1RwWHNiNXV6OFBWcnVOVEJ3VkxlNkV0V011NVFRRzBVKzE4L0U4MUMyVmhjZEhRZ3ZpMEVlb0JqU0pIWVphaVdETmFuTHdnZ0RRPT0K",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-linux-x64.deb"
+    },
+    "linux-aarch64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzFVUmdyZkdydkhoVXVPUnFnbjJKc04yKzVrbXd4bXZMaXEzZEhhTkpBcDhXcUtNZXZUeklyZDhMMTQrWFBwRlZWYXJVSTUzRjRGMmxKY0xzUkswWWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3Mjc4CWZpbGU6VVVNYWlsLTAuMTIuMS1saW51eC1hYXJjaDY0LmRlYgpwNFV0L2EvV2RvT0d0WHo0cXdqRzRBMTBBczBoMmhoZVlMZWg3MkkwakV1d1JZRFgyR1hYR3ZPZTR4ZE5MV0ZiVm82Z0UzUCs1V2YybFdyOC9LditCUT09Cg==",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-linux-arm64.deb"
+    },
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VytTRUIzQUtoQ2hBOUtRTCtnb21lV3lnaE1lRU9OKzdRcVcrWW03UVI0dHBmV0llV01NQi85enNQTHdnNk0xWm1NWENMcmxFbzdVdUJBMFRlb3BiRGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3Mjc5CWZpbGU6VVVNYWlsLTAuMTIuMS1saW51eC14ODZfNjQucnBtCnVmYlFnamk4M3IraE0zemg0Rk9kQXQydW4vZ2FoZlZ4RTVQcjhaUXZoNlNFbnFwVE1FY1VWUkFaVGoxdUlOanRnRUV5bTRaSnc2d1I5dUs3enBRQkNBPT0K",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-linux-x64.rpm"
+    },
+    "linux-aarch64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzdHdW80cmsrdDlvZFpxYStvQ3B6YzNycG1MYWNMZWtQRnBXZmpySnhaVFVmOTVHd0hxUnRXV1VZUzdoY3NaM0tBVzQ4U1pubWV4MDZTdS9UaGVQaEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM3MjgwCWZpbGU6VVVNYWlsLTAuMTIuMS1saW51eC1hYXJjaDY0LnJwbQp1NkxmaVdlV0ZEM0ZudzdWRlFKUVEveW5PUDZlSGwyMEJxSUxSekdhbEplY1dQRm1lRmJJTTNieEtkZmxhNDRWekVaLy9yNVoxbS8yRjl1bUVVWVVEQT09Cg==",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-linux-arm64.rpm"
+    }
+  }
+}

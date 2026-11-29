@@ -1,9 +1,9 @@
 {
-  "version": "0.12.0-beta.13",
-  "url": "https://github.com/MinifyX/UwUMail-Client/releases/download/v0.12.0-beta.13/UwUMail-android.apk",
-  "sha256": "66329c18a695b42f78a95210ec8a5625976a597d152cdb40868b48d00d4555ba",
+  "version": "0.12.1",
+  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v0.12.1/UUMail-android.apk",
+  "sha256": "fe89b252d37465cfb619157dc569c1d22c6688e0c00b3ceb57ae06154b4fc992",
   "notes": {
-    "de": "- Pakete: „Beim Shop ansehen“ öffnet die Bestellung direkt beim Shop, wenn die Mail sie verlinkt\n- „Jetzt aktualisieren“ fragt den Paketdienst (DHL, UPS, FedEx) nach dem aktuellen Stand, wenn der Server das erlaubt; die letzte Nachfrage steht am Paket (bei UwUMail-Servern ab 0.38.0)",
-    "en": "- Parcels: “View at shop” opens the order at the shop when the mail links it\n- “Refresh now” asks the carrier (DHL, UPS, FedEx) for the latest status when the server allows it; the last lookup shows on the parcel (on UwUMail servers from 0.38.0)"
+    "de": "- Neues Branding: UUMail 悠邮 mit einem ruhigen Umschlag-Logo im Leisure-Stil\n- Alle Symbole, App-Icons und Store-Grafiken sind auf das neue UUMail-Zeichen umgestellt\n- Repository und Dokumentation heißen jetzt UUMail-Client",
+    "en": "- New branding: UUMail 悠邮 with a calm leisure-style envelope logo\n- All icons, app icons and store graphics now use the UUMail mark\n- Repository and documentation renamed to UUMail-Client"
   }
 }
