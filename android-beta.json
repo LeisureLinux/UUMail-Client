@@ -1,10 +1,10 @@
 {
-  "version": "26.11.4",
-  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.4/UUMail-android.apk",
-  "sha256": "97f5d01b7cfe1d94e1f5534cf22449e4a6d8427ad8c29f801e85fad924dbaf7f",
+  "version": "26.11.5",
+  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.5/UUMail-android.apk",
+  "sha256": "096f218cfc57fb2ba43e411a432704723905fcb83882d555ed487f940f52b6af",
   "notes": {
-    "de": "- Behoben: PGP/MIME-Signaturen wurden gegen die falschen Bytes geprüft (nur Body statt vollständiger MIME-Teil mit Headern). Debian-DLA-Nachrichten werden jetzt korrekt verifiziert.",
-    "en": "- Fixed: PGP/MIME signatures were verified against the wrong bytes (body only instead of the full MIME part including headers). Debian DLA messages now verify correctly.",
-    "zh": "- 修复：PGP/MIME 签名校验使用了错误的字节范围（只校验正文，未包含 MIME 头）。Debian DLA 邮件现在可以正确验证。"
+    "de": "- Behoben: Konten auf selbst gehosteten Servern wurden fälschlich als Microsoft 365 erkannt, wenn die Domain nur ein Entra-Verzeichnis hat. Der Microsoft-365-Login wurde dadurch übersprungen und die JMAP-Autoerkennung funktioniert wieder.",
+    "en": "- Fixed: accounts on self-hosted servers were misdetected as Microsoft 365 when the domain merely had an Entra directory. The false Office 365 login is gone and JMAP autodiscovery works again.",
+    "zh": "- 修复：当域名仅存在 Entra 目录时，自建服务器邮箱被误判为 Microsoft 365，导致跳转到 Office 登录且 JMAP 自动发现失败。现在只有 MX 真正指向 Microsoft 时才走 M365。"
   }
 }
