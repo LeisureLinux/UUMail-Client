@@ -1,27 +1,27 @@
 {
-  "version": "26.11.3",
-  "notes": "{\"de\":\"- Behoben: Der Einstellungseintrag für Abwesenheitsnotizen zeigte nur den Übersetzungsschlüssel\\n- Die Signaturprüfung wird nach dem Import eines öffentlichen Schlüssels sofort aktualisiert\",\"en\":\"- Fixed: the out-of-office settings entry showed only the translation key\\n- Signature verification now refreshes immediately after importing a public key\",\"zh\":\"- 修复：设置里的“自动回复”入口显示为翻译键 settings.vacation\\n- 导入公钥后立即刷新签名验证结果\"}",
-  "pub_date": "2026-11-30T06:57:32Z",
+  "version": "26.11.4",
+  "notes": "{\"de\":\"- Behoben: PGP/MIME-Signaturen wurden gegen die falschen Bytes geprüft (nur Body statt vollständiger MIME-Teil mit Headern). Debian-DLA-Nachrichten werden jetzt korrekt verifiziert.\",\"en\":\"- Fixed: PGP/MIME signatures were verified against the wrong bytes (body only instead of the full MIME part including headers). Debian DLA messages now verify correctly.\",\"zh\":\"- 修复：PGP/MIME 签名校验使用了错误的字节范围（只校验正文，未包含 MIME 头）。Debian DLA 邮件现在可以正确验证。\"}",
+  "pub_date": "2026-11-30T08:32:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzBnN0c5M1U5R1RoQ1EyOXo4T25SaWdsTURwZ3MxZEdPaTJIclhsalJHNUgzTitjTHBucEF5WDNGTEtURDAwL1ZsT1JGVFhERzRhU1p3OVBYTm9LQlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIxMjA0CWZpbGU6VVVNYWlsLVNldHVwLTI2LjExLjMuZXhlClpuUGkzdVFEUHN2c1hlS3hWVTdkWFZpcEJZVUI1Ti8yRllzWlBuNG9hRlNweTNlVEFGK0wrRzNuZVN6MmtrZFJOVCs5Y0ZjVUtKelpiZGVZUVkveERRPT0K",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.3/UUMail-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1V3pndWw3RWZ4cXdISDVVL1Q4SFJKQms4ZDFXOFlvZHE3aERCQytwN3NWT1lsZlI5Sy9keFVLRTdzMzJlWEtTcWRzeE9wM0hFTEhEakdud1RTb1NBMndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2OTc3CWZpbGU6VVVNYWlsLVNldHVwLTI2LjExLjQuZXhlCitmMlFOdzFsWkRVMWhjTzZQY29FOW90RXVFaU1PaVpZVFgwLzRGZGJmbDJVWGJuRHR2dGdEZnBWSFNtZS9Rc1RYQ3VXSlRBRm1wVlo3Y1U2RFRJd0F3PT0K",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.4/UUMail-windows-x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzV5aWtvM1EvRVdQM01Dbm1zTDdYaFJOcEgyLzVBbFAremFIYjlZaGlrdDRnN0FFNGR3ZXk0VGdUeENvVjV5eWhVUFZTVzZXSnBtTCsrSzZXalZTendBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIxMjA1CWZpbGU6VVVNYWlsLVVwZGF0ZS0yNi4xMS4zLW1hY29zLWFwcGxlLXNpbGljb24KSnBVVmxCSWpRNHM0YjA1bVVLVngrVzduRnNrNGRmV2w3WlhXUmZlOGlsRytIN1h3MWtvM2ZCTWgzb3dhSFlZTUZ4U0EyUXdER0c5TmFwaTVSckxaRGc9PQo=",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.3/UUMail-update-macos-universal"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1Vy90T3dmQThWRkNlZ0krS0FWMjN3YU00R3Fwa0lBUFVnWnpFUGNWbFdzNXhOclEyRTdLUlBDWE1qYms0elBNMWw5SnRYQkt2a1c0b3ZZQkJ3S09tc0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2OTc4CWZpbGU6VVVNYWlsLVVwZGF0ZS0yNi4xMS40LW1hY29zLWFwcGxlLXNpbGljb24KQzNDTnNhZDJxYUxGNEJUMmZyVGVoS1J6RWZyekFGUzBXeWZvelAwYlBvNGw4TVIrRHRVeW1CUlhmbHdXZUNoMVVRbFpaZCtWNUQ1SjJkSzQ4YzY1Q3c9PQo=",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.4/UUMail-update-macos-universal"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1V3hydHY2cFpZb1NoS1NnSlhPZEs3TmVWd1N1dUxnRTRoRGQ0UFNnV01FRUZGampvS04vTGNNMy8wVlg1d0cvNHVlV2NzR3pBUjRXbThaVmh6Qm5hcGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIxMjA1CWZpbGU6VVVNYWlsLVVwZGF0ZS0yNi4xMS4zLW1hY29zLWludGVsClRKTExaQ3pTdDBTZ2wrdGtTdTdVUHJ1c0o5bGZ5OFdVeXErUVp4ZG1ENFMwaUE1UzMyY00wd2QzQnN5ZzR2bUcwQmxTTUtvNCtiRUdQbWl2QnprU0FBPT0K",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.3/UUMail-update-macos-universal"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzRWV3JCVGt6c0Z6b3NuSmMyY1EvbVFaOXBvYW9mZUh4TUYrZEtpVUYxMVQvdCttSHF6Nmc1bzJuUUYzd2xoTlVzb2VvQmlSaC91SXRmQVhOa01Uc2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2OTc4CWZpbGU6VVVNYWlsLVVwZGF0ZS0yNi4xMS40LW1hY29zLWludGVsCmoxVVdPamwxM0RDYjVxWDB0TjRMdmZnbmJDOU91YVNEQ2dZRlRuaDMzVDJZWTMzeDR6bmxXaGkxemlSWDVmOEx0ZGpnczdveHc4OTdhc0FNSjc3d0F3PT0K",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.4/UUMail-update-macos-universal"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzF3YUNJNCtGUE5ET3JBUlpVclJRT2g0T3pmb0t0ZUxzZ3JDMHVOTjlQTWp2TzRVcWlpaG02T3o4WE1zSDlYZmJJUkxZeG1SNENpK1EzMUZZYmJGb0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIxMjA2CWZpbGU6VVVNYWlsLVNldHVwLTI2LjExLjMteDg2XzY0LkFwcEltYWdlCllPWjBsSGdpQkEzY1Y3d2RDcm0yRlIyUC90MVkvQ3J3akVDRlRWS2NjSzZSZ1hHd0h4NGVZUG1XMWF1d28vOEtGL0JCZS9Pa0lXMk5HR1huZ0l4WkRBPT0K",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.3/UUMail-update-linux-x64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1Vy85a3NjRTZCb3ZzU2N2eVllTWpnSWs3NUxvSDl6Z3N6ZGxVYkxhcTRKbk9rNjQ2d20vTjM1TlF4SFJjSXBNRlNrOXdyU1VtcGRPaGMyTlIxYmNqQndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2OTc5CWZpbGU6VVVNYWlsLVNldHVwLTI2LjExLjQteDg2XzY0LkFwcEltYWdlCkF1dER4UnRNLzB0SjhGbnpCdWJsWFlDRDNOYVA3ZFdJam5HSW5leGNmWGFoY2NuMFFLcWhIcDh6MEpzajhubkhxendqZHlCVmE1dVpJcng5MmZmWUNnPT0K",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.4/UUMail-update-linux-x64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzdFZ0hZRmZvS2pVb2dwYnhTcnpuckZCREhsejY0alphUGp1T2lHbXptck1sc09GV1l6TFU4M3QyQlNBOTJ3a2FZWE9MSmdzdDJOZDV4eXV1dHNIZlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIxMjA2CWZpbGU6VVVNYWlsLTI2LjExLjMtbGludXgteDg2XzY0LmRlYgpCekFCSWVHNkFkVGxQNk52YVF5ZDlzZXg3QjcyQTlKbUpVa1JxWThBaDFVL1AvdUVDMm85Mk9wMGsza0Y2VnVIZyt3SUdCQzE4aUpmMmliZGl3bzlBUT09Cg==",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.3/UUMail-linux-amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzRKeGJDb3YwVkZIU0dRb3dxejJyNmF0M0UyVGhtaTB5eElUZ3M1OUpwa3FKdW90YTNBYmpKSWlqV25INGVsdnFTcG85UXhWSFVwTHlwR1ROekR1ZWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2OTgwCWZpbGU6VVVNYWlsLTI2LjExLjQtbGludXgteDg2XzY0LmRlYgpiT1hMNGdaM2NmUjlVV2txZ1RBYnJaaFB0RGFJaEd5RUVHekVaTWlSTEtybzZzV0tjTUtKelhCM1FyVDh0ZTMwZDV3NkFVV2x0dzY0Z1o5Yi9ZR25Bdz09Cg==",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.4/UUMail-linux-amd64.deb"
     }
   }
 }

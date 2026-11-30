@@ -1,10 +1,10 @@
 {
-  "version": "26.11.3",
-  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.3/UUMail-android.apk",
-  "sha256": "f79f1f96f1e23d43544002d29c26ba405bbfd4b989db5b793dbd335319b0e544",
+  "version": "26.11.4",
+  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.4/UUMail-android.apk",
+  "sha256": "97f5d01b7cfe1d94e1f5534cf22449e4a6d8427ad8c29f801e85fad924dbaf7f",
   "notes": {
-    "de": "- Behoben: Der Einstellungseintrag für Abwesenheitsnotizen zeigte nur den Übersetzungsschlüssel\n- Die Signaturprüfung wird nach dem Import eines öffentlichen Schlüssels sofort aktualisiert",
-    "en": "- Fixed: the out-of-office settings entry showed only the translation key\n- Signature verification now refreshes immediately after importing a public key",
-    "zh": "- 修复：设置里的“自动回复”入口显示为翻译键 settings.vacation\n- 导入公钥后立即刷新签名验证结果"
+    "de": "- Behoben: PGP/MIME-Signaturen wurden gegen die falschen Bytes geprüft (nur Body statt vollständiger MIME-Teil mit Headern). Debian-DLA-Nachrichten werden jetzt korrekt verifiziert.",
+    "en": "- Fixed: PGP/MIME signatures were verified against the wrong bytes (body only instead of the full MIME part including headers). Debian DLA messages now verify correctly.",
+    "zh": "- 修复：PGP/MIME 签名校验使用了错误的字节范围（只校验正文，未包含 MIME 头）。Debian DLA 邮件现在可以正确验证。"
   }
 }
