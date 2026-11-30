@@ -1,10 +1,10 @@
 {
-  "version": "26.11.2",
-  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.2/UUMail-android.apk",
-  "sha256": "008b0639141aad727a35e5e10ddc35092042f2fa6f5fda0a4965d24477bcc81f",
+  "version": "26.11.3",
+  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.3/UUMail-android.apk",
+  "sha256": "f79f1f96f1e23d43544002d29c26ba405bbfd4b989db5b793dbd335319b0e544",
   "notes": {
-    "de": "- Abwesenheitsnotizen (Out of Office) über JMAP VacationResponse: Zeitraum, Betreff und Antwort pro Postfach\n- Behoben: Öffentlicher Schlüssel wurde nicht importiert, wenn die Signatur von einem Signier-Unterschlüssel stammt (Debian DLA)",
-    "en": "- Out-of-office replies through JMAP VacationResponse: time range, subject and reply per mailbox\n- Fixed: public key import failed when a message was signed by a signing subkey (Debian DLA)",
-    "zh": "- 新增自动回复（外出）：通过 JMAP VacationResponse 按邮箱设置时间区间、主题和回复内容\n- 修复：DLA 等邮件由签名子密钥签署时，公钥导入失败的问题"
+    "de": "- Behoben: Der Einstellungseintrag für Abwesenheitsnotizen zeigte nur den Übersetzungsschlüssel\n- Die Signaturprüfung wird nach dem Import eines öffentlichen Schlüssels sofort aktualisiert",
+    "en": "- Fixed: the out-of-office settings entry showed only the translation key\n- Signature verification now refreshes immediately after importing a public key",
+    "zh": "- 修复：设置里的“自动回复”入口显示为翻译键 settings.vacation\n- 导入公钥后立即刷新签名验证结果"
   }
 }
