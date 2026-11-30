@@ -1,10 +1,10 @@
 {
-  "version": "26.11.1",
-  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.1/UUMail-android.apk",
-  "sha256": "49d8f903943ad7984910d0eb87d63efb908f9d98f2476315b3e71534da5b236b",
+  "version": "26.11.2",
+  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.2/UUMail-android.apk",
+  "sha256": "008b0639141aad727a35e5e10ddc35092042f2fa6f5fda0a4965d24477bcc81f",
   "notes": {
-    "de": "- Neues Versionsschema YY.MM.xx, passend zum Server (26.11.1)\n- JMAP-Autoerkennung für selbst gehostete Freelamp-Server\n- UUMail 悠邮 mit ruhigem Umschlag-Logo und 小悠 (SiaoU)",
-    "en": "- New YY.MM.xx version scheme aligned with the server (26.11.1)\n- JMAP autodiscovery for the self-hosted Freelamp server\n- UUMail 悠邮 with a calm envelope logo and 小悠 (SiaoU)",
-    "zh": "- 版本号改为与服务端的 YY.MM.xx 格式对齐（26.11.1）\n- 修复自建 Freelamp 服务器的 JMAP 自动发现\n- UUMail 悠邮：绿色信封 Logo 与吉祥物小悠 (SiaoU)"
+    "de": "- Abwesenheitsnotizen (Out of Office) über JMAP VacationResponse: Zeitraum, Betreff und Antwort pro Postfach\n- Behoben: Öffentlicher Schlüssel wurde nicht importiert, wenn die Signatur von einem Signier-Unterschlüssel stammt (Debian DLA)",
+    "en": "- Out-of-office replies through JMAP VacationResponse: time range, subject and reply per mailbox\n- Fixed: public key import failed when a message was signed by a signing subkey (Debian DLA)",
+    "zh": "- 新增自动回复（外出）：通过 JMAP VacationResponse 按邮箱设置时间区间、主题和回复内容\n- 修复：DLA 等邮件由签名子密钥签署时，公钥导入失败的问题"
   }
 }
