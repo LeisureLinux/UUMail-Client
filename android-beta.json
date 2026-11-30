@@ -1,10 +1,10 @@
 {
-  "version": "26.11.5",
-  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.5/UUMail-android.apk",
-  "sha256": "096f218cfc57fb2ba43e411a432704723905fcb83882d555ed487f940f52b6af",
+  "version": "26.11.6",
+  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.11.6/UUMail-android.apk",
+  "sha256": "06ac11a2f72904e17b554ff94fc36edaecfd9cac0d1128a3e096fc970b16dddd",
   "notes": {
-    "de": "- Behoben: Konten auf selbst gehosteten Servern wurden fälschlich als Microsoft 365 erkannt, wenn die Domain nur ein Entra-Verzeichnis hat. Der Microsoft-365-Login wurde dadurch übersprungen und die JMAP-Autoerkennung funktioniert wieder.",
-    "en": "- Fixed: accounts on self-hosted servers were misdetected as Microsoft 365 when the domain merely had an Entra directory. The false Office 365 login is gone and JMAP autodiscovery works again.",
-    "zh": "- 修复：当域名仅存在 Entra 目录时，自建服务器邮箱被误判为 Microsoft 365，导致跳转到 Office 登录且 JMAP 自动发现失败。现在只有 MX 真正指向 Microsoft 时才走 M365。"
+    "de": "- Behoben: Beim Anlegen eines KI-Anbieters mit eigener Adresse (Ollama / OpenAI-kompatibel) stürzte UUMail auf älteren Android-WebView-Versionen beim Tippen in das Adressfeld ab.\n- Verbessert: Fehlt unter Linux der Berechtigungsdialog (Polkit-Agent), erklärt UUMail nun deutlich, warum kein Passwortfenster erscheint.",
+    "en": "- Fixed: adding an AI provider with a custom address (Ollama / OpenAI-compatible) crashed UUMail while typing in the address field on older Android WebViews.\n- Improved: on Linux, when no polkit agent is running, UUMail now explains why the update password window does not appear.",
+    "zh": "- 修复：在较旧的 Android WebView 上，添加带自定义地址的 AI 服务提供方（Ollama / OpenAI 兼容）时，往地址框输入内容会导致应用崩溃。\n- 改进：Linux 上如果没有运行 polkit 授权代理，更新时现在会明确提示为何没有弹出密码窗口。"
   }
 }
