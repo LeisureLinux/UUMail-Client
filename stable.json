@@ -1,15 +1,15 @@
 {
-  "version": "26.12.4",
-  "notes": "{\"de\":\"- Behoben: Regeln konnten nach einer Änderung durch den Server nicht mehr angezeigt werden. Eine umformulierte Kopfzeile im Sieve-Skript ließ UUMail alle Regeln als fremd ansehen.\\n- Behoben: „In ein Verzeichnis verschieben“ nutzte die lokale Ordner-ID statt der mailbox-ID des Servers, wodurch Regeln wirkungslos waren.\",\"en\":\"- Fixed: rules could no longer be read after the server reworded a comment in the Sieve script; UUMail treated all of them as foreign and showed none.\\n- Fixed: \\\"move to folder\\\" used the local folder id instead of the server's mailbox id, so rules silently did nothing.\",\"zh\":\"- 修复：服务端调整 Sieve 脚本注释后，客户端把所有规则误判为外部脚本，导致规则列表读不出来。\\n- 修复：“移动到文件夹”动作误用本地文件夹 ID 而非服务器 mailbox ID，导致规则静默失效。\"}",
-  "pub_date": "2026-12-02T01:18:03Z",
+  "version": "26.12.5",
+  "notes": "{\"de\":\"- Behoben: Beim Verschieben einer Nachricht in den Spam-Ordner konnte es passieren, dass sie in UUMail weiter im Posteingang blieb, obwohl Server und Telefon sie schon unter Spam hatten.\\n- Behoben: Eine erneut gesendete Zu- oder Absage einer Einladung schickte dem Organisator eine zweite Antwort. Dieselbe Antwort wird jetzt nur einmal gesendet.\\n- Behoben: Ein zwischen Kalendern oder Adressbüchern verschobener Termin bzw. Kontakt konnte doppelt erscheinen, wenn das Löschen der alten Kopie fehlschlug; ein erneuter Versuch räumt das jetzt auf.\",\"en\":\"- Fixed: marking a message as spam could leave it in UUMail's inbox while the server and phone already showed it under spam.\\n- Fixed: retrying an invitation reply could mail the organizer a second answer. The same answer is now sent only once.\\n- Fixed: an event or contact moved between calendars or address books could appear twice when removing the old copy failed; a retry now cleans it up.\",\"zh\":\"- 修复：把邮件标为垃圾后，服务器和手机已在垃圾箱，UUMail 本地却仍留在收件箱。\\n- 修复：重试邀请回复会向组织者重复发送同一封答复；现在同一答复只发一次。\\n- 修复：事件或联系人在日历/地址簿之间移动时，若删除旧副本失败会留下两份；现在重试可自动清理。\"}",
+  "pub_date": "2026-12-02T07:19:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzkzRFRWdmpoalVJL3c0Vm53d1BFblRNdGZLaVpsNmdBQWJFeXc4dDZVMUM2cUJCZzM5RXhDS1JDdUxoYmxwRm9neVhrNlM2OVJycERnK3FJMEhyV0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTczNzA1CWZpbGU6VVVNYWlsLVNldHVwLTI2LjEyLjQuZXhlClVFcnA3cjRWaDBrQy9zTmMweHBQVGU4RytmanIyNWZEN1dITENDNWRiVExVYUFEOTRBaVpLajRHbEFFaE9jR2tnaVN5b0NLeW5LS1FwM1hMN3ZOaENRPT0K",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.4/UUMail-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1V3k4WjBhSG51cU9yYnltcitlNWN4enFpWmxSdjZHSkNLVTlqMVZWd1MzMUFMZ0Z4ZGthMHNCYmUrZ1F1b1NjR2xwUGl5UTVQRW9NOUVwRGl2bnhhT0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk1Mzg2CWZpbGU6VVVNYWlsLVNldHVwLTI2LjEyLjUuZXhlCnpaVHQxTVhEMHhmaFV1NDlISnNaSlR0Ujl5N2ExM09sOGg2VVVyVnhGRy90VHIyYmJxTkNHZUZzR1VXanhKR3VIZkxHdFMyL2hsZzBMRmlTR1I2c0J3PT0K",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.5/UUMail-windows-x64-setup.exe"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1Vzh6RVdwdTF2VUl1eDZTVTRWVnB6TU02dy9CV1E1L3lubm85YWJtTDZkclg4ZjBGNWdwMSs2ZTYxT0JtQStwZW80MnRHOURDM1pobm1HcENtc2p6WlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTczNzA1CWZpbGU6VVVNYWlsLTI2LjEyLjQtbGludXgteDg2XzY0LmRlYgpEdDB1amkwWVp1OUtGbDhFZVZraG80d0RDL3B1Z2JBVUlEOGhPelZjeXgxZ2JWeWV6U3hqUEJJRTNKYjVrV0Vad1BlNFIxL09rYWhkM1d0SksvdjFCQT09Cg==",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.4/UUMail-linux-amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzRVRGV0d08rUklVQXJGN2U1MlFYY0psLzU2N1pjakFnUzl5aVhDalRGUjVVK2JMWE5DS1NUZW5XeWJqbXdxa2tZNTJIQzQ0dWpocUFiVkZqRDFSU1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk1Mzg2CWZpbGU6VVVNYWlsLTI2LjEyLjUtbGludXgteDg2XzY0LmRlYgpCZVBMZmlhOUV0THB3cVJEL1ZBeTZXVkJiNWFFeTBMS3gzVWcyYnIrblBaQ3d2Njl4Wml6Q283d3NGOWFZL1M4cXZQSCsvTXNULzRmUkh2UmE0cXdBdz09Cg==",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.5/UUMail-linux-amd64.deb"
     }
   }
 }
