@@ -1,15 +1,15 @@
 {
-  "version": "26.12.5",
-  "notes": "{\"de\":\"- Behoben: Beim Verschieben einer Nachricht in den Spam-Ordner konnte es passieren, dass sie in UUMail weiter im Posteingang blieb, obwohl Server und Telefon sie schon unter Spam hatten.\\n- Behoben: Eine erneut gesendete Zu- oder Absage einer Einladung schickte dem Organisator eine zweite Antwort. Dieselbe Antwort wird jetzt nur einmal gesendet.\\n- Behoben: Ein zwischen Kalendern oder Adressbüchern verschobener Termin bzw. Kontakt konnte doppelt erscheinen, wenn das Löschen der alten Kopie fehlschlug; ein erneuter Versuch räumt das jetzt auf.\",\"en\":\"- Fixed: marking a message as spam could leave it in UUMail's inbox while the server and phone already showed it under spam.\\n- Fixed: retrying an invitation reply could mail the organizer a second answer. The same answer is now sent only once.\\n- Fixed: an event or contact moved between calendars or address books could appear twice when removing the old copy failed; a retry now cleans it up.\",\"zh\":\"- 修复：把邮件标为垃圾后，服务器和手机已在垃圾箱，UUMail 本地却仍留在收件箱。\\n- 修复：重试邀请回复会向组织者重复发送同一封答复；现在同一答复只发一次。\\n- 修复：事件或联系人在日历/地址簿之间移动时，若删除旧副本失败会留下两份；现在重试可自动清理。\"}",
-  "pub_date": "2026-12-02T07:19:00Z",
+  "version": "26.12.6",
+  "notes": "{\"de\":\"- Behoben: Wenn die Terminerkennung scheitert, steht die eigentliche Ursache jetzt im Protokoll statt nur einer allgemeinen Meldung.\",\"en\":\"- Fixed: when finding appointments fails, the real reason is now written to the log instead of only a generic message.\",\"zh\":\"- 修复：查找日程失败时，日志现在会记下真实原因，而不只是显示一句通用提示。\"}",
+  "pub_date": "2026-12-02T13:12:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1V3k4WjBhSG51cU9yYnltcitlNWN4enFpWmxSdjZHSkNLVTlqMVZWd1MzMUFMZ0Z4ZGthMHNCYmUrZ1F1b1NjR2xwUGl5UTVQRW9NOUVwRGl2bnhhT0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk1Mzg2CWZpbGU6VVVNYWlsLVNldHVwLTI2LjEyLjUuZXhlCnpaVHQxTVhEMHhmaFV1NDlISnNaSlR0Ujl5N2ExM09sOGg2VVVyVnhGRy90VHIyYmJxTkNHZUZzR1VXanhKR3VIZkxHdFMyL2hsZzBMRmlTR1I2c0J3PT0K",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.5/UUMail-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzNlUndscTJURk9jSVI3b253elNiTUgwblVsYWVrWlNiQlY4emRvUG9TWjhDMVpoWHN6NlBTMjUwMk1ubVVFTWdjejFYeG15TCtoUWwzWFJHSk5peEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE2NTQ4CWZpbGU6VVVNYWlsLVNldHVwLTI2LjEyLjYuZXhlClVsU0NDZmpLSkN1aWtGRkw1cWNPNUJ2dGE4YUJuUk0vandIOUs2RmVtZzVXK3FKajFZakVFYXZIL3B4cng0bUMwMXp0ZEtJajkzOUZQendCVEZBMUFBPT0K",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.6/UUMail-windows-x64-setup.exe"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzRVRGV0d08rUklVQXJGN2U1MlFYY0psLzU2N1pjakFnUzl5aVhDalRGUjVVK2JMWE5DS1NUZW5XeWJqbXdxa2tZNTJIQzQ0dWpocUFiVkZqRDFSU1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk1Mzg2CWZpbGU6VVVNYWlsLTI2LjEyLjUtbGludXgteDg2XzY0LmRlYgpCZVBMZmlhOUV0THB3cVJEL1ZBeTZXVkJiNWFFeTBMS3gzVWcyYnIrblBaQ3d2Njl4Wml6Q283d3NGOWFZL1M4cXZQSCsvTXNULzRmUkh2UmE0cXdBdz09Cg==",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.5/UUMail-linux-amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzJReUlNbGJ1S3k2RG9iaFY4NFJHaHlZUjlVaUpyS21JOFpaM0ROaTdvUGNBakJCc0hhU3YrVGRrMVhzTnF0Z0hGK2UxSmNOYTZ2L1g3bXA3QXFFc3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE2NTQ4CWZpbGU6VVVNYWlsLTI2LjEyLjYtbGludXgteDg2XzY0LmRlYgoyRkduMS93UmxtK1dBWngxZDBoeTdMUlIxNEZiUzFWR09vU2IxNGIrK2JFcFg2TUNFUW5HWkFyK1VFL1ExKzNIWk5uSkJsOXdyTWs1emxzZ0xUdjZEUT09Cg==",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.6/UUMail-linux-amd64.deb"
     }
   }
 }

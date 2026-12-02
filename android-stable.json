@@ -1,10 +1,10 @@
 {
-  "version": "26.12.5",
-  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.5/UUMail-android.apk",
-  "sha256": "75939a0ee958d2384b653cfd2042850376beb98c3c4626afb66bd06960f2047d",
+  "version": "26.12.6",
+  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.6/UUMail-android.apk",
+  "sha256": "4d475bfdd4dfe39e41486a9bce87cca7a2070722c99987069b0f5cbc854ee459",
   "notes": {
-    "de": "- Behoben: Beim Verschieben einer Nachricht in den Spam-Ordner konnte es passieren, dass sie in UUMail weiter im Posteingang blieb, obwohl Server und Telefon sie schon unter Spam hatten.\n- Behoben: Eine erneut gesendete Zu- oder Absage einer Einladung schickte dem Organisator eine zweite Antwort. Dieselbe Antwort wird jetzt nur einmal gesendet.\n- Behoben: Ein zwischen Kalendern oder Adressbüchern verschobener Termin bzw. Kontakt konnte doppelt erscheinen, wenn das Löschen der alten Kopie fehlschlug; ein erneuter Versuch räumt das jetzt auf.",
-    "en": "- Fixed: marking a message as spam could leave it in UUMail's inbox while the server and phone already showed it under spam.\n- Fixed: retrying an invitation reply could mail the organizer a second answer. The same answer is now sent only once.\n- Fixed: an event or contact moved between calendars or address books could appear twice when removing the old copy failed; a retry now cleans it up.",
-    "zh": "- 修复：把邮件标为垃圾后，服务器和手机已在垃圾箱，UUMail 本地却仍留在收件箱。\n- 修复：重试邀请回复会向组织者重复发送同一封答复；现在同一答复只发一次。\n- 修复：事件或联系人在日历/地址簿之间移动时，若删除旧副本失败会留下两份；现在重试可自动清理。"
+    "de": "- Behoben: Wenn die Terminerkennung scheitert, steht die eigentliche Ursache jetzt im Protokoll statt nur einer allgemeinen Meldung.",
+    "en": "- Fixed: when finding appointments fails, the real reason is now written to the log instead of only a generic message.",
+    "zh": "- 修复：查找日程失败时，日志现在会记下真实原因，而不只是显示一句通用提示。"
   }
 }
