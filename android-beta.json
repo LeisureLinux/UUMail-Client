@@ -1,10 +1,10 @@
 {
-  "version": "26.12.3",
-  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.3/UUMail-android.apk",
-  "sha256": "a1212c37c0c0e83cafc657bf633afa98df61e1e1d6f1167738c720761aa63643",
+  "version": "26.12.4",
+  "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.4/UUMail-android.apk",
+  "sha256": "26abd7a191a33d381aff10e98b23a67deea7ac4709336bd016bb9e992722792c",
   "notes": {
-    "de": "- Neu: Einstellungen → Konten bietet „E-Mails neu laden“: der lokale E-Mail-Cache wird gelöscht und alles erneut vom Server geladen. Hilft, wenn ein Server neu aufgesetzt wurde und alte Nachrichten nicht mehr geöffnet werden konnten.\n- Behoben: Nach einer Server-Neueinrichtung konnte eine alte Kopie einer Nachricht geöffnet werden, deren Daten beim Server nicht mehr vorhanden waren. UUMail erkennt solche Nachrichten jetzt an der Message-ID und aktualisiert sie.\n- „Mit UUMail neu anmelden“ steht jetzt immer bei UUMail-Konten bereit, nicht erst wenn das Konto einen Fehler meldet.",
-    "en": "- New: Settings → Accounts offers \"Re-download mail\": it clears the local mail cache and fetches everything from the server again. Use it after a server was rebuilt and old messages would no longer open.\n- Fixed: after a server rebuild, an old copy of a message with stale server data could be opened and fail. UUMail now recognises it by its Message-ID and updates it.\n- \"Sign in again with UUMail\" is now always available on UUMail accounts, not only after the account reports an error.",
-    "zh": "- 新增：设置 → 账号中增加“重新下载邮件”，清空本地邮件缓存并从服务器重新拉取全部邮件；服务器重建后旧邮件打不开时可用它恢复。\n- 修复：服务器重建后，本地可能保留指向失效数据的旧邮件副本，打开发生错误。现在按 Message-ID 识别并就地更新。\n- “使用 UUMail 重新登录”现在在 UUMail 账号下始终可见，不再只在账号报错时才出现。"
+    "de": "- Behoben: Regeln konnten nach einer Änderung durch den Server nicht mehr angezeigt werden. Eine umformulierte Kopfzeile im Sieve-Skript ließ UUMail alle Regeln als fremd ansehen.\n- Behoben: „In ein Verzeichnis verschieben“ nutzte die lokale Ordner-ID statt der mailbox-ID des Servers, wodurch Regeln wirkungslos waren.",
+    "en": "- Fixed: rules could no longer be read after the server reworded a comment in the Sieve script; UUMail treated all of them as foreign and showed none.\n- Fixed: \"move to folder\" used the local folder id instead of the server's mailbox id, so rules silently did nothing.",
+    "zh": "- 修复：服务端调整 Sieve 脚本注释后，客户端把所有规则误判为外部脚本，导致规则列表读不出来。\n- 修复：“移动到文件夹”动作误用本地文件夹 ID 而非服务器 mailbox ID，导致规则静默失效。"
   }
 }
