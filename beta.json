@@ -1,15 +1,15 @@
 {
-  "version": "26.12.6",
-  "notes": "{\"de\":\"- Behoben: Wenn die Terminerkennung scheitert, steht die eigentliche Ursache jetzt im Protokoll statt nur einer allgemeinen Meldung.\",\"en\":\"- Fixed: when finding appointments fails, the real reason is now written to the log instead of only a generic message.\",\"zh\":\"- 修复：查找日程失败时，日志现在会记下真实原因，而不只是显示一句通用提示。\"}",
-  "pub_date": "2026-12-02T13:12:08Z",
+  "version": "26.12.7",
+  "notes": "{\"de\":\"- Neu: Lokale Ordner (nur PC). Mails bleiben auf diesem Rechner und werden nicht hochgeladen; kostenlos als einfache Dateien, mit Enterprise-Lizenz auch verschlüsselt.\\n- Neu: Mails aus einem anderen Postfach in lokale Ordner kopieren (über das Verschieben-Menü).\\n- Neu: Einmalige Migration lokaler Thunderbird-Ordner in die verschlüsselte Bibliothek über das Kommandozeilen-Werkzeug.\\n- Behoben: Wenn die Terminerkennung scheitert, steht die Ursache jetzt im Protokoll.\",\"en\":\"- New: Local folders (PC only). Mail stays on this computer and is never uploaded; free plain storage, with an optional encrypted enterprise vault.\\n- New: copy mail from any mailbox into a local folder (from the move menu).\\n- New: one-time migration of Thunderbird Local Folders into the encrypted vault via the CLI tool.\\n- Fixed: when finding appointments fails, the reason is now written to the log.\",\"zh\":\"- 新增：本地文件夹（仅 PC）。邮件只保存在本机、不上传；免费版以普通文件存储，企业版可启用加密。\\n- 新增：可在「移动」菜单中把任意邮箱的邮件复制到本地文件夹。\\n- 新增：可用命令行工具一次性把 Thunderbird 本地文件夹迁移到加密库。\\n- 修复：查找日程失败时，日志现在会记下真实原因。\"}",
+  "pub_date": "2026-12-03T00:40:10Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzNlUndscTJURk9jSVI3b253elNiTUgwblVsYWVrWlNiQlY4emRvUG9TWjhDMVpoWHN6NlBTMjUwMk1ubVVFTWdjejFYeG15TCtoUWwzWFJHSk5peEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE2NTQ4CWZpbGU6VVVNYWlsLVNldHVwLTI2LjEyLjYuZXhlClVsU0NDZmpLSkN1aWtGRkw1cWNPNUJ2dGE4YUJuUk0vandIOUs2RmVtZzVXK3FKajFZakVFYXZIL3B4cng0bUMwMXp0ZEtJajkzOUZQendCVEZBMUFBPT0K",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.6/UUMail-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1V3lHdkdxanVEem8xRFVieEgzK2R6NXNLdUdTUnFaeGJrRzIwMm1rOEhudDNuNEV3a01YaWxDSXZDbVZKTW16Z1ppa3RuUEtHeXoxaktUYnBKaThIOEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU3NzQ0CWZpbGU6VVVNYWlsLVNldHVwLTI2LjEyLjcuZXhlCjN3eldXZFByWW9ObDE5SWZJY1k3cVprakdpUUxZQ3ZzTGZxNFFTN05ETDNxdHZEbi9xL29Qd2gyekswZVJWTUhwVnAyckwyc1FPMnB6WmRjK0c4TENnPT0K",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.7/UUMail-windows-x64-setup.exe"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzJReUlNbGJ1S3k2RG9iaFY4NFJHaHlZUjlVaUpyS21JOFpaM0ROaTdvUGNBakJCc0hhU3YrVGRrMVhzTnF0Z0hGK2UxSmNOYTZ2L1g3bXA3QXFFc3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE2NTQ4CWZpbGU6VVVNYWlsLTI2LjEyLjYtbGludXgteDg2XzY0LmRlYgoyRkduMS93UmxtK1dBWngxZDBoeTdMUlIxNEZiUzFWR09vU2IxNGIrK2JFcFg2TUNFUW5HWkFyK1VFL1ExKzNIWk5uSkJsOXdyTWs1emxzZ0xUdjZEUT09Cg==",
-      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.6/UUMail-linux-amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZFQ2RnhHbWN1VzgySDkrVmxSS0p0UUcvSnlERS8vdEpwNzdZTlBtTXBTUEFIWHdhRktrQTJ6REYvWFRsZkVzbjVOK3A4b2ZGNkZtUG9LdFo3K1huWVUvaGRVMWoyN2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU3NzQ1CWZpbGU6VVVNYWlsLTI2LjEyLjctbGludXgteDg2XzY0LmRlYgpmL1MyamJIY3JUT2ovazdvMVZjNzVSN0NvQTVwZFJZaEZMemx1UDFDOUZlR3paVlI0SlpPM0RqOXZ2a1JBQ2xobVJrMGp0Z2xaZHNFY01KVFdzK3dEdz09Cg==",
+      "url": "https://github.com/LeisureLinux/UUMail-Client/releases/download/v26.12.7/UUMail-linux-amd64.deb"
     }
   }
 }
